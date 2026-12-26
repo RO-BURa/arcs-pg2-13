@@ -1,0 +1,6 @@
+q=13 t=2 N=37 deg G=22 emax=12 bad monomials(X-deg): 11 12 24 25
+total 1469373920 allowed 863877
+q=13 t=3 N=50 deg G=21 emax=11 bad monomials(X-deg): 11 12 24 25 37 38
+total 921019880 allowed 112620
+q=13 t=4 N=64 deg G=21 emax=10 bad monomials(X-deg): 12 25 38 51
+total 911966836 allowed 112620

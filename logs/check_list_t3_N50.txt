@@ -1,0 +1,5 @@
+patterns 112620 degree 21
+listed patterns checked by direct expansion: 112620 all in I^t
+random compositions 200000 satisfying 2211 mismatches 0
+closed under all 2184 elements of PGL(2,13)
+max excess 8

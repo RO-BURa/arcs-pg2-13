@@ -1,0 +1,6 @@
+q=11 t=2 N=32 deg G=19 emax=10 bad monomials(X-deg): 10 21
+total 53720316 allowed 432048
+q=11 t=3 N=43 deg G=18 emax=9 bad monomials(X-deg): 10 21 32
+total 33690306 allowed 31912
+fdc00002dde2f512604007013dae86484adb68a2395b2c6120751ebafe7ce28f  r32.txt
+d9880d5d8636ee6bb19428d12cc2a8b04d7c466cc3521891d03de35c61ec2638  r43.txt
